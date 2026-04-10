@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">proyecto 5</string>
+    <string name="txt_ruta">Ruta</string>
+    <string name="txt_camba">Camba</string>
+    <string name="txt_aplicacion">aplicacion de transpote publico</string>
+    <string name="txt_linea_de_micros">linea de micros</string>
+    <string name="txt_bienbenida">BIENBENIDO A MI APP</string>
+    <string name="btn_entrar">entrar</string>
+</resources>
