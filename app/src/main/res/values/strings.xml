@@ -6,4 +6,8 @@
     <string name="txt_linea_de_micros">linea de micros</string>
     <string name="txt_bienbenida">BIENBENIDO A MI APP</string>
     <string name="btn_entrar">entrar</string>
+    <string name="txt_num_placa">numero de unidad /placa</string>
+    <string name="plaint_linea">ejemplo linea 72 - centro</string>
+    <string name="copyrigth">Todos os derechos reservado</string>
+    <string name="btn_consultar">consultar micro</string>
 </resources>
